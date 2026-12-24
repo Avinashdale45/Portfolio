@@ -8,120 +8,126 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
   <div class="progress" aria-hidden="true"></div>
+
   <header class="header">
-    <a class="logo" href="#top" aria-label="Avinash Dale home">A/D<span>.</span></a>
+    <a class="logo" href="#top" aria-label="Avinash Dale home">A<span>/</span>D</a>
     <nav class="desktop-nav" aria-label="Primary navigation">
       <a href="#work">Work</a>
-      <a href="#stack">Stack</a>
+      <a href="#stack">Capabilities</a>
       <a href="#about">About</a>
     </nav>
-    <a class="nav-contact" href="#contact">Let’s work <span>↗</span></a>
+    <a class="hire-link" href="#contact">Hire me <span>↗</span></a>
     <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false">Menu</button>
   </header>
   <nav class="mobile-nav" aria-label="Mobile navigation">
-    <a href="#work">Work</a><a href="#stack">Stack</a><a href="#about">About</a><a href="#contact">Contact</a>
+    <a href="#work">Work</a><a href="#stack">Capabilities</a><a href="#about">About</a><a href="#contact">Contact</a>
   </nav>
 
   <main id="top">
     <section class="hero">
       <div class="hero-copy reveal">
         <p class="status"><span></span> Available for opportunities</p>
-        <h1>Developer for<br><em>useful</em> software.</h1>
-        <p class="intro">I’m Avinash — a developer and data professional turning ideas into reliable applications, clear dashboards and practical machine learning systems.</p>
+        <h1>Code.<br>Analyze.<br><em>Build.</em></h1>
+        <p class="intro">I’m Avinash, a developer and data professional creating thoughtful applications, actionable dashboards and machine learning systems.</p>
         <div class="hero-actions">
-          <a class="button button-dark" href="#work">Explore work <span>↓</span></a>
-          <a class="button button-light" href="Avinash Dale resume - 24 Dec 2026.pdf" download>View résumé <span>↗</span></a>
+          <a class="button button-accent" href="#work">Explore projects <span>↓</span></a>
+          <a class="button button-ghost" href="Avinash Dale resume - 24 Dec 2026.pdf" download>Download résumé <span>↗</span></a>
         </div>
       </div>
-      <div class="hero-code reveal" aria-label="Code sample">
-        <div class="code-bar"><div><i></i><i></i><i></i></div><span>insight.py</span></div>
-        <pre><code><span class="code-muted"># transform data into decisions</span>
-<span class="code-key">from</span> portfolio <span class="code-key">import</span> projects
-
-<span class="code-key">def</span> <span class="code-function">build</span>(problem):
-    data = clean(problem.source)
-    model = test(data.features)
-    app = deploy(model)
-    <span class="code-key">return</span> impact(app)
-
-<span class="code-muted"># status</span>
-<span class="code-key">while</span> learning:
-    improve(code)
-    ship(value)</code></pre>
-        <div class="code-footer"><span>● Local environment</span><b>Ready</b></div>
+      <div class="hero-terminal reveal">
+        <div class="terminal-top"><div><i></i><i></i><i></i></div><span>avinish@portfolio:~</span></div>
+        <div class="terminal-body">
+          <p><b>$</b> cat profile.json</p>
+          <pre>{
+  <span>"name"</span>: "Avinash Dale",
+  <span>"role"</span>: ["Developer", "Data Analyst"],
+  <span>"focus"</span>: ["Python", "ML", "BI"],
+  <span>"status"</span>: "open_to_work"
+}</pre>
+          <p><b>$</b> run portfolio --mode=impact</p>
+          <div class="terminal-result"><span>Building useful things</span><i></i></div>
+        </div>
       </div>
     </section>
 
-    <section class="metrics" aria-label="Portfolio highlights">
-      <div><strong>4+</strong><span>End-to-end projects</span></div>
-      <div><strong>8 mo.</strong><span>Industry experience</span></div>
-      <div><strong>100%</strong><span>Inventory model test accuracy</span></div>
-    </section>
+    <div class="ticker" aria-hidden="true">
+      <div><span>PYTHON</span><i>✦</i><span>SQL</span><i>✦</i><span>POWER BI</span><i>✦</i><span>MACHINE LEARNING</span><i>✦</i><span>STREAMLIT</span><i>✦</i><span>TABLEAU</span><i>✦</i><span>PYTHON</span><i>✦</i><span>SQL</span></div>
+    </div>
 
     <section class="section work" id="work">
       <div class="section-head reveal">
-        <p>01 — Selected work</p>
-        <h2>Projects with<br>a purpose.</h2>
+        <p>01 / Selected work</p>
+        <h2>Projects built<br>for <em>impact.</em></h2>
       </div>
       <div class="project-grid">
-        <article class="project project-featured reveal">
-          <div class="project-top"><span>01 / NLP</span><a href="https://github.com/Avinashdale45/P728-Sentiment-Analysis-NLP_Project-" target="_blank" rel="noopener">View repository ↗</a></div>
-          <div class="project-main">
+        <article class="project project-primary reveal">
+          <div class="project-index">01</div>
+          <div class="project-content">
+            <p>NLP · Python · Streamlit</p>
             <h3>Customer Review<br>Sentiment Analyzer</h3>
-            <p>Natural language pipeline for 1,440 Amazon reviews, with single-review, batch-upload and aspect-level analysis.</p>
+            <div class="project-score"><strong>80.9%</strong><span>classification<br>accuracy</span></div>
           </div>
-          <div class="project-bottom"><span>TF-IDF</span><span>Logistic Regression</span><strong>80.9% accuracy</strong></div>
+          <a class="project-link" href="https://github.com/Avinashdale45/P728-Sentiment-Analysis-NLP_Project-" target="_blank" rel="noopener">View project ↗</a>
+          <div class="project-visual" aria-hidden="true"><div class="signal"><i></i><i></i><i></i><i></i><i></i></div><span>sentiment<span>86</span></span></div>
         </article>
 
         <article class="project reveal">
-          <div class="project-top"><span>02 / ML</span><a href="https://github.com/Avinashdale45/Inventory-Stock-Prediction" target="_blank" rel="noopener">View repository ↗</a></div>
-          <div class="project-main">
+          <div class="project-index">02</div>
+          <div class="project-content">
+            <p>Machine Learning · Streamlit</p>
             <h3>Inventory Risk<br>Prediction</h3>
-            <p>Model that predicts stockout and overstock risk and suggests practical inventory actions.</p>
+            <div class="project-score"><strong>100%</strong><span>test set<br>accuracy</span></div>
           </div>
-          <div class="project-bottom"><span>XGBoost</span><span>Streamlit</span><strong>100% test accuracy</strong></div>
+          <a class="project-link" href="https://github.com/Avinashdale45/Inventory-Stock-Prediction" target="_blank" rel="noopener">View project ↗</a>
         </article>
 
         <article class="project reveal">
-          <div class="project-top"><span>03 / Analytics</span><a href="https://github.com/Avinashdale45/HR-Analytics-Dashboard" target="_blank" rel="noopener">View repository ↗</a></div>
-          <div class="project-main">
+          <div class="project-index">03</div>
+          <div class="project-content">
+            <p>Power BI · DAX · Analytics</p>
             <h3>HR Analytics<br>Dashboard</h3>
-            <p>Interactive executive dashboard for workforce, attrition and department analysis.</p>
+            <div class="project-score"><strong>BI</strong><span>executive<br>dashboard</span></div>
           </div>
-          <div class="project-bottom"><span>Power BI</span><span>DAX</span><strong>Executive view</strong></div>
+          <a class="project-link" href="https://github.com/Avinashdale45/HR-Analytics-Dashboard" target="_blank" rel="noopener">View project ↗</a>
         </article>
 
-        <article class="project reveal">
-          <div class="project-top"><span>04 / ML</span><a href="https://github.com/Avinashdale45/ML-Project" target="_blank" rel="noopener">View repository ↗</a></div>
-          <div class="project-main">
-            <h3>Student Mental<br>Health Prediction</h3>
-            <p>Regression analysis using social, academic and wellbeing factors to predict mental health scores.</p>
+        <article class="project project-wide reveal">
+          <div class="project-index">04</div>
+          <div class="project-content">
+            <p>Regression · Data Pipeline</p>
+            <h3>Student Mental Health<br>Prediction</h3>
           </div>
-          <div class="project-bottom"><span>Python</span><span>Regression</span><strong>Data pipeline</strong></div>
+          <a class="project-link" href="https://github.com/Avinashdale45/ML-Project" target="_blank" rel="noopener">View project ↗</a>
         </article>
       </div>
     </section>
 
     <section class="section stack" id="stack">
       <div class="section-head reveal">
-        <p>02 — Technical stack</p>
-        <h2>Tools I use to<br>get things done.</h2>
+        <p>02 / Capabilities</p>
+        <h2>Tools across<br>the <em>stack.</em></h2>
       </div>
-      <div class="stack-grid reveal">
-        <div><span>01</span><h3>Languages</h3><p>Python · SQL · R · HTML · CSS · JavaScript</p></div>
-        <div><span>02</span><h3>Data &amp; ML</h3><p>pandas · NumPy · scikit-learn · XGBoost · EDA</p></div>
-        <div><span>03</span><h3>Analytics</h3><p>Power BI · Tableau · Excel · Power Query · DAX</p></div>
-        <div><span>04</span><h3>Deployment</h3><p>Streamlit · Git · GitHub · MySQL · Jupyter</p></div>
+      <div class="stack-list reveal">
+        <div><span>01</span><h3>Languages &amp; Data</h3><p>Python · SQL · R · pandas · NumPy · MySQL</p></div>
+        <div><span>02</span><h3>Machine Learning</h3><p>scikit-learn · XGBoost · EDA · Classification · Regression</p></div>
+        <div><span>03</span><h3>Analytics &amp; BI</h3><p>Power BI · Tableau · Excel · Power Query · DAX</p></div>
+        <div><span>04</span><h3>Delivery</h3><p>Streamlit · Git · GitHub · Jupyter · Interactive apps</p></div>
       </div>
     </section>
 
     <section class="section about" id="about">
-      <div class="portrait reveal"><img src="avi1.jpg" alt="Avinash Dale"></div>
+      <div class="portrait reveal">
+        <img src="avi.jpg" alt="Avinash Dale">
+        <div class="portrait-label"><span>Based in</span><strong>Pune, India</strong></div>
+      </div>
       <div class="about-copy reveal">
-        <p class="kicker">03 — About</p>
-        <h2>Curious by nature.<br>Practical by design.</h2>
-        <p>I have a BSc in Computer Science and hands-on machine learning internship experience at AI Variant. I’m comfortable moving across analysis, modeling, dashboarding and deployment—and I care about the product outcome, not just the notebook.</p>
+        <p>03 / About</p>
+        <h2>Logical mind.<br><em>Creative hands.</em></h2>
+        <div class="about-rule"></div>
+        <p>I hold a BSc in Computer Science and have hands-on machine learning internship experience at AI Variant. I enjoy moving from messy data to a clear story—and from a useful model to an accessible product.</p>
         <dl>
           <div><dt>Education</dt><dd>BSc Computer Science · CGPA 6.85</dd></div>
           <div><dt>Experience</dt><dd>Data Science Intern · AI Variant</dd></div>
@@ -131,18 +137,24 @@
     </section>
 
     <section class="contact" id="contact">
-      <p>04 — Contact</p>
-      <h2>Let’s build something<br><em>worth using.</em></h2>
-      <a class="contact-email" href="mailto:daleavinash1@gmail.com">daleavinash1@gmail.com <span>↗</span></a>
-      <div class="contact-links">
-        <a href="https://github.com/Avinashdale45" target="_blank" rel="noopener">GitHub ↗</a>
-        <a href="https://www.linkedin.com/in/avinash-dale-25445b318/" target="_blank" rel="noopener">LinkedIn ↗</a>
-        <button type="button" class="copy-phone" data-copy="+918010076925">+91 80100 76925 <span>Copy</span></button>
+      <div class="contact-inner reveal">
+        <p>04 / Contact</p>
+        <h2>Got a challenge?<br><em>Let’s solve it.</em></h2>
+        <a class="contact-email" href="mailto:daleavinash1@gmail.com">daleavinash1@gmail.com <span>↗</span></a>
+        <div class="contact-links">
+          <a href="https://github.com/Avinashdale45" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/avinash-dale-25445b318/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <button type="button" class="copy-phone" data-copy="+918010076925">+91 80100 76925 <span>Copy</span></button>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer><a class="logo" href="#top">A/D<span>.</span></a><p>Developer · Data Analyst · Data Scientist</p><span>© <b id="year"></b></span></footer>
+  <footer>
+    <a class="logo" href="#top">A<span>/</span>D</a>
+    <p>Developer · Data Analyst · Data Scientist</p>
+    <span>© <b id="year"></b></span>
+  </footer>
   <button class="top-button" type="button" aria-label="Back to top">↑</button>
   <script src="script.js"></script>
 </body>
