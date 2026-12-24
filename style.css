@@ -299,21 +299,7 @@ section {
 }
 
 .portrait-status {
-  position: absolute;
-  left: 50%;
-  bottom: -18px;
-  transform: translateX(-50%);
-  display: inline-flex;
-  align-items: center;
-  gap: 0.55rem;
-  padding: 0.55rem 0.75rem;
-  border: 1px solid var(--border-subtle);
-  border-radius: 999px;
-  background: var(--bg-card);
-  color: var(--text-primary);
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
-  font-size: 0.78rem;
-  white-space: nowrap;
+  display: none;
 }
 
 .portrait-status span {
