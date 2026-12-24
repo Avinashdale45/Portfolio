@@ -240,33 +240,37 @@ section {
 
 .hero-portrait {
   position: relative;
-  width: min(100%, 420px);
+  width: min(100%, 390px);
+  aspect-ratio: 1;
   justify-self: center;
-  padding: 0.7rem;
-  border: 1px solid rgba(56, 189, 248, 0.32);
-  border-radius: 30% 30% 18px 18px;
-  background: linear-gradient(145deg, rgba(56, 189, 248, 0.16), rgba(245, 185, 66, 0.08));
-  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.34);
+  padding: 0.55rem;
+  border: 1px solid rgba(56, 189, 248, 0.38);
+  border-radius: 50%;
+  background: linear-gradient(145deg, rgba(56, 189, 248, 0.18), rgba(245, 185, 66, 0.12));
+  box-shadow:
+    0 28px 70px rgba(0, 0, 0, 0.34),
+    0 0 0 12px rgba(56, 189, 248, 0.035);
 }
 
 .hero-portrait::before {
   content: "";
   position: absolute;
-  inset: -14px;
-  border: 1px solid rgba(245, 185, 66, 0.22);
-  border-radius: 36% 36% 26px 26px;
-  transform: rotate(3deg);
+  inset: -16px;
+  border: 1px dashed rgba(245, 185, 66, 0.32);
+  border-radius: 50%;
+  transform: rotate(-8deg);
   pointer-events: none;
 }
 
 .hero-portrait img {
   display: block;
   width: 100%;
-  aspect-ratio: 4 / 5;
+  height: 100%;
+  aspect-ratio: 1;
   object-fit: cover;
-  object-position: 50% 14%;
-  border-radius: 32% 32% 12px 12px;
-  filter: saturate(0.96) contrast(1.04);
+  object-position: 50% 18%;
+  border-radius: 50%;
+  filter: saturate(0.98) contrast(1.04);
 }
 
 .portrait-accent {
@@ -296,8 +300,9 @@ section {
 
 .portrait-status {
   position: absolute;
-  left: -22px;
-  bottom: 22px;
+  left: 50%;
+  bottom: -18px;
+  transform: translateX(-50%);
   display: inline-flex;
   align-items: center;
   gap: 0.55rem;
@@ -907,7 +912,7 @@ textarea:focus {
   }
 
   .hero-portrait {
-    width: min(82vw, 350px);
+    width: min(78vw, 350px);
   }
 
   .contact-grid {
