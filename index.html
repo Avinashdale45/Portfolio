@@ -1,237 +1,373 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Avinash Dale — Data Analyst and Data Scientist portfolio.">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Avinash Dale | Data Analyst &amp; Data Scientist</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="scroll-progress" aria-hidden="true"></div>
-  <div class="site-noise" aria-hidden="true"></div>
+  <div id="scroll-progress"></div>
 
-  <header class="site-header">
-    <a class="brand" href="#home" aria-label="Avinash Dale home">
-      <span class="brand-mark">AD</span>
-      <span>Avinash Dale</span>
-    </a>
-    <nav class="desktop-nav" aria-label="Primary navigation">
-      <a class="nav-link active" href="#home">Home</a>
-      <a class="nav-link" href="#about">About</a>
-      <a class="nav-link" href="#experience">Experience</a>
-      <a class="nav-link" href="#projects">Projects</a>
-      <a class="nav-link" href="#contact">Contact</a>
-    </nav>
-    <div class="header-actions">
-      <button class="icon-btn theme-toggle" type="button" aria-label="Toggle color theme">◐</button>
-      <a class="resume-link" href="Avinash Dale resume - 24 Dec 2026.pdf" download>Resume <span>↗</span></a>
-      <button class="menu-toggle icon-btn" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+  <!-- Header & Navigation -->
+  <header>
+    <div class="nav-container">
+      <a href="#home" class="logo">Avinash Dale</a>
+
+      <!-- Desktop Navigation -->
+      <nav class="desktop-nav">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Action Controls -->
+      <div class="nav-actions">
+        <a href="Avinash Dale resume - 24 Dec 2026.pdf" download class="btn-outline">&#10515; Resume</a>
+        <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle dark or light theme" title="Switch theme">&#9680;</button>
+        <button id="menu-toggle" class="hamburger-btn" type="button" aria-label="Open navigation menu" aria-expanded="false">&#9776;</button>
+      </div>
     </div>
+
+    <!-- Collapsible Mobile Menu Drawer -->
+    <nav id="mobile-menu" class="mobile-nav" aria-label="Mobile Navigation">
+      <a href="#home" class="nav-link mobile-link active">Home</a>
+      <a href="#about" class="nav-link mobile-link">About</a>
+      <a href="#projects" class="nav-link mobile-link">Projects</a>
+      <a href="#education" class="nav-link mobile-link">Education</a>
+      <a href="#contact" class="nav-link mobile-link">Contact</a>
+    </nav>
   </header>
 
-  <nav class="mobile-nav" aria-label="Mobile navigation">
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#experience">Experience</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-  </nav>
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <span class="hero-badge">Open to Data Analyst &amp; Data Scientist Roles</span>
+    <h1>Hi, I&rsquo;m <span>Avinash Dale</span></h1>
+    <div class="typing-role" id="typing-role">Data Analyst &amp; Data Scientist</div>
+    <p>
+      I build end-to-end data projects, from data cleaning and exploratory analysis to machine learning classification models, Power BI dashboards, and interactive Streamlit apps.
+    </p>
+    <div class="hero-actions">
+      <a href="https://github.com/Avinashdale45" target="_blank" class="btn-primary">Explore My Projects</a>
+      <a href="#contact" class="btn-outline">Get In Touch</a>
+    </div>
+  </section>
 
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-copy reveal">
-        <div class="availability"><span></span> Open to opportunities</div>
-        <p class="eyebrow">Data Analyst · Data Scientist</p>
-        <h1>I turn complex data into <em>clear decisions.</em></h1>
-        <p class="hero-lede">I’m Avinash, a data professional building end-to-end analytics, machine learning models and interactive products that make data useful.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#projects">Explore my work <span>↓</span></a>
-          <a class="button button-secondary" href="#contact">Let’s talk <span>↗</span></a>
-        </div>
-        <div class="hero-proof">
-          <div><strong>8</strong><span>Months<br>experience</span></div>
-          <div><strong>4+</strong><span>End-to-end<br>projects</span></div>
-          <div><strong>100%</strong><span>Model accuracy<br>on test set</span></div>
-        </div>
+  <!-- Impact Highlights -->
+  <section class="stats-section">
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-number">8 Mos</div>
+        <div class="stat-label">ML Internship &amp; Training</div>
       </div>
-      <div class="hero-visual reveal">
-        <div class="portrait-wrap">
-          <div class="portrait-frame"><img src="avi.jpg" alt="Avinash Dale"></div>
-          <div class="orbit orbit-one"></div>
-          <div class="orbit orbit-two"></div>
-        </div>
-        <div class="floating-card floating-card-top">
-          <span class="card-icon">BI</span>
-          <div><small>Specialties</small><strong>Analytics &amp; ML</strong></div>
-        </div>
-        <div class="floating-card floating-card-bottom">
-          <span class="status-pulse"></span>
-          <div><small>Currently</small><strong>Building with data</strong></div>
-        </div>
+      <div class="stat-card">
+        <div class="stat-number">4+</div>
+        <div class="stat-label">End-to-End Data Projects</div>
       </div>
-    </section>
+      <div class="stat-card">
+        <div class="stat-number">80%</div>
+        <div class="stat-label">Manual Effort Cut via Automation</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">6</div>
+        <div class="stat-label">Industry Certifications</div>
+      </div>
+    </div>
+  </section>
 
-    <section class="ticker" aria-label="Core skills">
-      <div class="ticker-track">
-        <span>Python</span><i>✦</i><span>SQL</span><i>✦</i><span>Power BI</span><i>✦</i><span>Machine Learning</span><i>✦</i><span>Tableau</span><i>✦</i><span>Streamlit</span><i>✦</i>
-        <span>Python</span><i>✦</i><span>SQL</span><i>✦</i><span>Power BI</span><i>✦</i><span>Machine Learning</span><i>✦</i><span>Tableau</span><i>✦</i><span>Streamlit</span>
-      </div>
-    </section>
+  <!-- About Me -->
+  <section id="about">
+    <h2 class="section-title">About Me</h2>
+    <p class="section-subtitle">
+      Data Analyst and Data Scientist with a BSc in Computer Science and hands-on machine learning internship experience at AI Variant. I work with Python, SQL, scikit-learn, Power BI, and Tableau to turn raw data into clear, actionable business insights.
+    </p>
 
-    <section class="section about" id="about">
-      <div class="section-heading reveal">
-        <p class="eyebrow">01 / About</p>
-        <h2>From raw rows to <em>real impact.</em></h2>
-      </div>
-      <div class="about-grid">
-        <div class="about-intro reveal">
-          <p>I’m a Data Analyst and Data Scientist with a BSc in Computer Science and hands-on internship experience at AI Variant. I enjoy the full journey—from cleaning messy data and uncovering patterns to training models and shipping practical applications.</p>
-          <a class="text-link" href="#experience">See my experience <span>→</span></a>
+    <div class="grid-3">
+      <!-- Skills Card -->
+      <div class="card">
+        <h3>Technical Skills</h3>
+        <div class="skill-group">
+          <div class="skill-group-label">Programming &amp; Databases</div>
+          <div class="pill-wrap">
+            <span class="pill">Python</span>
+            <span class="pill">SQL</span>
+            <span class="pill">MySQL</span>
+            <span class="pill">R</span>
+          </div>
         </div>
-        <div class="skills-panel reveal">
-          <div class="skill-row"><span>01</span><div><strong>Analytics &amp; BI</strong><p>SQL, Power BI, Tableau, Excel, Power Query</p></div></div>
-          <div class="skill-row"><span>02</span><div><strong>Machine Learning</strong><p>Python, scikit-learn, XGBoost, EDA, classification</p></div></div>
-          <div class="skill-row"><span>03</span><div><strong>Data &amp; Delivery</strong><p>pandas, NumPy, R, MySQL, Streamlit</p></div></div>
+        <div class="skill-group">
+          <div class="skill-group-label">Machine Learning &amp; Stats</div>
+          <div class="pill-wrap">
+            <span class="pill">scikit-learn</span>
+            <span class="pill">XGBoost</span>
+            <span class="pill">Feature Engineering</span>
+            <span class="pill">Classification</span>
+            <span class="pill">Regression</span>
+            <span class="pill">EDA</span>
+          </div>
         </div>
-      </div>
-    </section>
-
-    <section class="section experience" id="experience">
-      <div class="section-heading reveal">
-        <p class="eyebrow">02 / Experience</p>
-        <h2>Experience that ships <em>outcomes.</em></h2>
-      </div>
-      <article class="experience-card reveal">
-        <div class="experience-meta">
-          <span class="experience-date">May – Dec 2026</span>
-          <span class="experience-place">AI Variant · India</span>
-        </div>
-        <div class="experience-content">
-          <p class="role">Data Science Intern</p>
-          <h3>Built an inventory risk system that caught every stockout in the test set.</h3>
-          <ul>
-            <li>Analyzed 5,000 inventory records across 10 operational features.</li>
-            <li>Built and compared Logistic Regression, Decision Tree, Random Forest and XGBoost models.</li>
-            <li>Achieved 100% test accuracy and deployed the final model in an interactive Streamlit app.</li>
-            <li>Performed SQL analysis, Python assignments and R programming throughout the internship.</li>
-          </ul>
-        </div>
-      </article>
-      <div class="cert-strip reveal">
-        <p>Selected certifications</p>
-        <div>
-          <span>Microsoft · Data Analyst 101</span>
-          <span>IBM · Data Analysis with Python</span>
-          <span>FutureSkills Prime · Data Science</span>
-          <span>Udemy · Google Cloud ML Prep</span>
-        </div>
-      </div>
-    </section>
-
-    <section class="section projects" id="projects">
-      <div class="projects-head reveal">
-        <div class="section-heading">
-          <p class="eyebrow">03 / Selected work</p>
-          <h2>Projects built to <em>answer.</em></h2>
-        </div>
-        <div class="filter-bar" aria-label="Project filters">
-          <button class="filter active" type="button" data-filter="all">All</button>
-          <button class="filter" type="button" data-filter="ml">ML &amp; NLP</button>
-          <button class="filter" type="button" data-filter="bi">Analytics</button>
+        <div class="skill-group">
+          <div class="skill-group-label">BI &amp; Deployment Tools</div>
+          <div class="pill-wrap">
+            <span class="pill">Power BI</span>
+            <span class="pill">Tableau</span>
+            <span class="pill">Excel</span>
+            <span class="pill">Power Query</span>
+            <span class="pill">pandas &amp; NumPy</span>
+            <span class="pill">Streamlit</span>
+          </div>
         </div>
       </div>
 
-      <div class="project-grid">
-        <article class="project-card project-featured reveal" data-category="ml">
-          <div class="project-number">01</div>
-          <div class="project-copy">
-            <p class="project-type">NLP · Streamlit · 2026</p>
-            <h3>Customer Review Sentiment Analyzer</h3>
-            <p>Classified 1,440 Amazon reviews with TF-IDF and Logistic Regression. Includes single-review predictions, batch uploads and aspect-level insights.</p>
-            <div class="project-metrics"><span>80.9% accuracy</span><span>0.69 macro-F1</span></div>
-            <div class="project-actions">
-              <a href="https://github.com/Avinashdale45/P728-Sentiment-Analysis-NLP_Project-" target="_blank" rel="noopener">View code ↗</a>
-              <a href="https://p728-sentiment-analysis-avinashdale.streamlit.app/" target="_blank" rel="noopener">Live app ↗</a>
+      <!-- Certifications Card -->
+      <div class="card">
+        <h3>Certifications</h3>
+        <ul class="clean-list">
+          <li><strong>Masters Program in Data Science</strong> (Gold Certificate) &ndash; FutureSkills Prime (Dec 2026)</li>
+          <li><strong>Data Analyst 101</strong> &ndash; Microsoft (Dec 2025)</li>
+          <li><strong>Google Cloud ML Engineer Prep</strong> &ndash; Udemy (Nov 2025)</li>
+          <li><strong>Data Analysis with Python</strong> &ndash; IBM (Aug 2025)</li>
+          <li ><strong>Complete 2026 Python Bootcamp</strong> &ndash; Learn Python from Scratch</li>
+          <li ><strong>TCS iON Career Edge</strong> &ndash; Young Professional (Aug 2024)</li>
+        </ul>
+      </div>
+
+      <!-- Experience Card -->
+      <div class="card">
+        <h3>Experience</h3>
+        <ul class="clean-list">
+          <li>
+            <strong>Data Science Intern</strong> &ndash; AI Variant<br>
+            <span class="muted-meta">May 2026 &ndash; Dec 2026</span>
+          </li>
+          <ul class="clean-list exp-bullets">
+          <li>Built an end-to-end machine learning classification solution to predict inventory stockout and overstock risks using 5,000 records and 10 features (current stock, daily demand, lead time, reorder point, sales, stock turnover, forecast error, season, item category, and supplier reliability).</li>
+          <li>Performed data quality checks (duplicates and missing values), 0/1 categorical encoding, and an 80/20 stratified train-test split with StandardScaler fitted only on training data to prevent data leakage.</li>
+          <li class="hidden-experience">Conducted exploratory data analysis (91% overstock vs 9% stockout split, feature distributions, correlation matrix &le; 0.04, supplier reliability, and season trends) to confirm no multicollinearity.</li>
+          <li class="hidden-experience">Handled class imbalance using balanced class weights and prioritized stockout recall and confusion matrix metrics for the minority class.</li>
+          <li class="hidden-experience">Trained and compared Logistic Regression, Decision Tree, Random Forest, and XGBoost models, achieving 100% accuracy and catching all 91 stockouts on 1,000 unseen test rows.</li>
+          <li class="hidden-experience">Deployed the final model as an interactive Streamlit web app (7 numeric inputs, 3 dropdowns) outputting risk class, stockout probability, and suggested actions.</li>
+          <li class="hidden-experience">data analysis, SQL queries, Python assignments, R programming tasks, and cross-functional responsibilities throughout the internship.</li>
+        </ul>
+        <button id="toggle-experience-btn" class="toggle-btn" type="button">+ Show More info</button>
+      
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2 class="section-title">Featured Projects</h2>
+    <p class="section-subtitle">Filter by domain to explore machine learning models, NLP pipelines, and BI dashboards.</p>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" type="button" data-filter="all">All Projects (4)</button>
+      <button class="filter-btn" type="button" data-filter="ml">Machine Learning &amp; NLP</button>
+      <button class="filter-btn" type="button" data-filter="bi">Power BI &amp; Analytics</button>
+      <button class="filter-btn" type="button" data-filter="automation">AI &amp; Automation</button>
+    </div>
+
+    <div class="grid-3">
+      <div class="card project-card" data-category="ml">
+        <span class="project-tag">NLP &middot; Streamlit &middot; Oct &ndash; Dec 2026</span>
+        <h3>Customer Review Sentiment Analyzer</h3>
+        <p class="card-desc">
+          Classified 1,440 Amazon reviews of the Samsung Galaxy M12 using TF-IDF and Logistic Regression, achieving 80.9% accuracy and 0.69 macro-F1. Supports single reviews, CSV/Excel batch uploads, and aspect-level insights.
+        </p>
+        <div class="project-links">
+          <a href="https://github.com/Avinashdale45/P728-Sentiment-Analysis-NLP_Project-" target="_blank"class="link-code">GitHub Code &#8599;</a>
+          <a href="https://p728-sentiment-analysis-avinashdale.streamlit.app/" target="_blank"class="link-demo">Live Streamlit App</a>
+        </div>
+      </div>
+
+      <div class="card project-card" data-category="ml">
+        <span class="project-tag">XGBoost &middot; Streamlit &middot; May &ndash; Sep 2026</span>
+        <h3>Inventory Stock Risk Prediction</h3>
+        <p class="card-desc">
+          Trained and compared four ML models across 5,000 inventory records to forecast stockout and overstock risks, reaching 100% accuracy on 1,000 test rows with actionable probability recommendations.
+        </p>
+        <div class="project-links">
+          <a href="https://github.com/Avinashdale45/Inventory-Stock-Prediction" target="_blank"class="link-code">GitHub Code &#8599;</a>
+          <a href=" https://inventory-stock-prediction.streamlit.app/" target="_blank" class="link-demo">Live Streamlit App</a>
+        </div>
+      </div>
+
+      <div class="card project-card" data-category="bi">
+        <span class="project-tag">Power BI &middot; Power Query &middot; DAX</span>
+        <h3>HR Analytics Dashboard</h3>
+        <p class="card-desc">
+          Interactive executive dashboard tracking headcount, attrition, and department trends built on a star-schema data model with custom DAX measures, dynamic slicers, and drill-through pages.
+        </p>
+        <div class="project-links">
+          <a href="https://github.com/Avinashdale45/HR-Analytics-Dashboard" target="_blank"class="link-code">View PBIX / Repo &#8599;</a>
+        </div>
+      </div>
+
+      <div class="card project-card" data-category="automation">
+        <span class="project-tag">Stress Handling &middot; Data Pipelines </span>
+        <h3>Predicting Student Mental Health Score from Social Media Usage</h3>
+        <p class="card-desc">
+          A regression project that predicts a student's Mental Health Score (continuous, ~3–10) from their social media habits, study time, sleep, physical activity, and stress level.        </p>
+        <div class="project-links">
+          <a href="https://github.com/Avinashdale45/ML-Project"target="_blank" class="link-code">GitHub Code &#8599;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education">
+    <h2 class="section-title">Education</h2>
+    <div class="grid-3">
+      <div class="card">
+        <span class="project-tag">Jul 2023 &ndash; Jun 2026</span>
+        <h3>BSc in Computer Science</h3>
+        <p class="card-desc">
+          K.J. Somaiya College, Kopargaon &middot; Savitribai Phule Pune University<br>
+          <strong class="highlight-text">CGPA: 6.85</strong>
+          <p></p>
+          <a href="https://kjscollege.com/" target="_blank"  target="_blank" rel="noopener noreferrer" class="btn-primary" style="padding: 0.35rem 0.75rem; font-size: 0.8rem; display: inline-block; margin-top: 0.75rem;">View College</a>
+
+
+        </p>
+      </div>
+      <div class="card">
+        <span class="project-tag">2022 &ndash; 2023</span>
+        <h3>12th, Maharashtra Board</h3>
+        <p class="card-desc">
+          Enzo-chem Junior College of Arts, Commerce and Science, Yeola<br>
+          <strong class="highlight-text">Score: 65.83%</strong>
+          <p></p>
+         <a href="https://share.google/J9NJXNRkxbnJvSGNn" target="_blank" rel="noopener noreferrer" class="btn-primary" style="padding: 0.35rem 0.75rem; font-size: 0.8rem; display: inline-block; margin-top: 0.75rem;">View College</a>
+
+        </p>
+      </div>
+      <div class="card">
+        <span class="project-tag">Secondary School</span>
+        <h3>10th, Maharashtra Board</h3>
+        <p class="card-desc">
+          M.S.G.S. Semi-English Medium School, Andarsul<br>
+          <strong class="highlight-text">Score: 64%</strong>
+          <p></p>
+          <a href="https://schools.org.in/nashik/27201501115/matoshri-shantabai-govindrao-sonawane-eng-med-school-andarsul.html" target="_blank" rel="noopener noreferrer" class="btn-primary" style="padding: 0.35rem 0.75rem; font-size: 0.8rem; display: inline-block; margin-top: 0.75rem;">View School</a>
+
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2 class="section-title">Get In Touch</h2>
+    <p class="section-subtitle">Available for Data Analyst and Data Scientist opportunities. Languages: English, Hindi, Marathi.</p>
+
+    <div class="contact-grid">
+      <div>
+        <div class="copy-row">
+          <div>
+            <div class="contact-label">Email</div>
+            <div class="contact-value">daleavinash1@gmail.com</div>
+          </div>
+          <button class="copy-btn" type="button" data-copy="daleavinash1@gmail.com">Copy</button>
+        </div>
+        <div class="copy-row">
+          <div>
+            <div class="contact-label">Phone</div>
+            <div class="contact-value">+91 80100 76925</div>
+          </div>
+          <button class="copy-btn" type="button" data-copy="+91 80100 76925">Copy</button>
+        </div>
+        <div class="copy-row">
+          <div>
+            <div class="contact-label">Profiles</div>
+            <div class="contact-value">
+              <span class="profile-link">linkedin.com/in/avinash-dale-25445b318</span><br>
+              <span class="profile-link">github.com/Avinashdale45</span>
             </div>
           </div>
-          <div class="project-art sentiment-art" aria-hidden="true">
-            <div class="mini-window"><b>Sentiment score</b><strong>86</strong><div class="mini-chart"><i></i><i></i><i></i><i></i><i></i></div></div>
-          </div>
-        </article>
-
-        <article class="project-card reveal" data-category="ml">
-          <div class="project-number">02</div>
-          <div class="project-copy">
-            <p class="project-type">Machine learning · Streamlit · 2026</p>
-            <h3>Inventory Stock Risk Prediction</h3>
-            <p>Forecasted stockout and overstock risk across 5,000 inventory records, with actionable probability recommendations.</p>
-            <div class="project-metrics"><span>100% test accuracy</span><span>1,000 test rows</span></div>
-            <div class="project-actions">
-              <a href="https://github.com/Avinashdale45/Inventory-Stock-Prediction" target="_blank" rel="noopener">View code ↗</a>
-              <a href="https://inventory-stock-prediction.streamlit.app/" target="_blank" rel="noopener">Live app ↗</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card reveal" data-category="bi">
-          <div class="project-number">03</div>
-          <div class="project-copy">
-            <p class="project-type">Power BI · DAX · Analytics</p>
-            <h3>HR Analytics Dashboard</h3>
-            <p>Executive dashboard tracking headcount, attrition and department trends through a star-schema model and custom DAX.</p>
-            <div class="project-metrics"><span>Star schema</span><span>Interactive drill-through</span></div>
-            <div class="project-actions"><a href="https://github.com/Avinashdale45/HR-Analytics-Dashboard" target="_blank" rel="noopener">View repository ↗</a></div>
-          </div>
-        </article>
-
-        <article class="project-card reveal" data-category="ml">
-          <div class="project-number">04</div>
-          <div class="project-copy">
-            <p class="project-type">Regression · Data pipeline</p>
-            <h3>Student Mental Health Prediction</h3>
-            <p>Regression project predicting student mental health scores from social media, sleep, study, activity and stress data.</p>
-            <div class="project-metrics"><span>Regression</span><span>Behavioral features</span></div>
-            <div class="project-actions"><a href="https://github.com/Avinashdale45/ML-Project" target="_blank" rel="noopener">View code ↗</a></div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="section education" id="education">
-      <div class="section-heading reveal">
-        <p class="eyebrow">04 / Education</p>
-        <h2>The foundation <em>behind the craft.</em></h2>
-      </div>
-      <div class="education-grid reveal">
-        <article><span>2023—2026</span><h3>BSc in Computer Science</h3><p>K.J. Somaiya College · SPPU</p><strong>CGPA 6.85</strong></article>
-        <article><span>2022—2023</span><h3>Higher Secondary</h3><p>Maharashtra Board · Yeola</p><strong>65.83%</strong></article>
-        <article><span>Secondary</span><h3>Secondary School</h3><p>Maharashtra Board · Andarsul</p><strong>64%</strong></article>
-      </div>
-    </section>
-
-    <section class="contact" id="contact">
-      <div class="contact-inner reveal">
-        <p class="eyebrow">05 / Contact</p>
-        <h2>Have a problem worth <em>solving?</em></h2>
-        <p>I’m available for Data Analyst and Data Scientist opportunities.</p>
-        <a class="button button-primary" href="mailto:daleavinash1@gmail.com">daleavinash1@gmail.com <span>↗</span></a>
-        <div class="contact-links">
-          <a href="https://www.linkedin.com/in/avinash-dale-25445b318/" target="_blank" rel="noopener">LinkedIn ↗</a>
-          <a href="https://github.com/Avinashdale45" target="_blank" rel="noopener">GitHub ↗</a>
-          <button class="copy-phone" type="button" data-copy="+918010076925">+91 80100 76925 <span>Copy</span></button>
         </div>
       </div>
-    </section>
-  </main>
 
-  <footer>
-    <a class="brand" href="#home"><span class="brand-mark">AD</span><span>Avinash Dale</span></a>
-    <p>Data Analyst &amp; Data Scientist · Pune, Maharashtra</p>
-    <span>© <span id="year"></span></span>
+      <form id="contact-form">
+        <input type="text" id="sender-name" placeholder="Your Name" required />
+        <input type="email" id="sender-email" placeholder="Your Email" required />
+        <textarea rows="4" id="sender-msg" placeholder="Hi Avinash, I'd like to discuss a Data Analyst role..." required></textarea>
+        <button type="submit" class="btn-primary submit-btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+   <!-- Clean & Modern Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <!-- Brand & Tagline -->
+      <div class="footer-brand">
+        <a href="#home" class="logo">Avinash Narayan Dale</a>
+        <p>Data Analyst &amp; Data Scientist &middot; Pune, Maharashtra, India</p>
+        <div class="footer-status">
+          <span class="status-dot"></span> Open to Immediate Opportunities
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <div class="footer-links">
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#practice">SQL &amp; Labs</a>
+          <a href="#education">Education</a>
+        </div>
+      </div>
+
+      <!-- Social Icon Buttons -->
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <div class="footer-social-icons">
+          <a href="https://github.com/Avinashdale45" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.02c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.03 11.03 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/avinash-dale-25445b318/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg>
+          </a>
+          <a href="mailto:daleavinash1@gmail.com" aria-label="Email" title="Email">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20 4H4C2.9 4 2 4.9 2 6V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4M20 8L12 13L4 8V6L12 11L20 6V8Z"/></svg>
+          </a>
+          <a href="https://wa.me/918010076925?s=t" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 15 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67M8.53 7.33C8.37 7.33 8.1 7.39 7.87 7.64C7.65 7.89 7 8.5 7 9.71C7 10.93 7.89 12.1 8 12.27C8.14 12.44 9.76 14.94 12.25 16C12.84 16.27 13.3 16.42 13.66 16.53C14.25 16.72 14.79 16.69 15.22 16.63C15.7 16.56 16.68 16.03 16.89 15.45C17.1 14.87 17.1 14.38 17.04 14.27C16.97 14.17 16.81 14.11 16.56 14C16.31 13.86 15.09 13.26 14.87 13.18C14.64 13.1 14.5 13.06 14.31 13.3C14.15 13.55 13.67 14.11 13.53 14.27C13.38 14.44 13.24 14.46 13 14.34C12.74 14.21 11.94 13.95 11 13.11C10.26 12.45 9.77 11.64 9.62 11.39C9.5 11.15 9.61 11 9.73 10.89C9.84 10.78 10 10.6 10.1 10.45C10.23 10.31 10.27 10.2 10.35 10.04C10.43 9.87 10.39 9.73 10.33 9.61C10.27 9.5 9.77 8.26 9.56 7.77C9.36 7.29 9.16 7.35 9 7.34C8.86 7.34 8.7 7.33 8.53 7.33Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; <span id="current-year">2026</span> Avinash Narayan Dale &middot; All Rights Reserved</p>
+    </div>
   </footer>
 
-  <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
+  <!-- Floating Action Buttons (FAB Stack) -->
+  <div class="fab-stack" aria-label="Quick Floating Actions">
+    <a href="https://wa.me/918010076925?s=t" target="_blank" rel="noopener noreferrer" class="fab-btn fab-whatsapp" aria-label="Chat on WhatsApp" title="Chat on WhatsApp">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 15 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67M8.53 7.33C8.37 7.33 8.1 7.39 7.87 7.64C7.65 7.89 7 8.5 7 9.71C7 10.93 7.89 12.1 8 12.27C8.14 12.44 9.76 14.94 12.25 16C12.84 16.27 13.3 16.42 13.66 16.53C14.25 16.72 14.79 16.69 15.22 16.63C15.7 16.56 16.68 16.03 16.89 15.45C17.1 14.87 17.1 14.38 17.04 14.27C16.97 14.17 16.81 14.11 16.56 14C16.31 13.86 15.09 13.26 14.87 13.18C14.64 13.1 14.5 13.06 14.31 13.3C14.15 13.55 13.67 14.11 13.53 14.27C13.38 14.44 13.24 14.46 13 14.34C12.74 14.21 11.94 13.95 11 13.11C10.26 12.45 9.77 11.64 9.62 11.39C9.5 11.15 9.61 11 9.73 10.89C9.84 10.78 10 10.6 10.1 10.45C10.23 10.31 10.27 10.2 10.35 10.04C10.43 9.87 10.39 9.73 10.33 9.61C10.27 9.5 9.77 8.26 9.56 7.77C9.36 7.29 9.16 7.35 9 7.34C8.86 7.34 8.7 7.33 8.53 7.33Z"/></svg>
+    </a>
+    <a href="https://www.linkedin.com/in/avinash-dale-25445b318/" target="_blank" rel="noopener noreferrer" class="fab-btn fab-linkedin" aria-label="LinkedIn Profile" title="LinkedIn Profile">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg>
+    </a>
+    <a href="https://github.com/Avinashdale45" target="_blank" rel="noopener noreferrer" class="fab-btn fab-github" aria-label="GitHub Profile" title="GitHub Profile">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.02c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.03 11.03 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+    </a>
+    <button id="back-to-top" class="fab-btn fab-top" type="button" aria-label="Back to top" title="Back to top">&#8593;</button>
+  </div>
+
+
+  <!-- Floating Back-to-Top Button -->
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top" title="Back to top">&#8593;</button>
+
   <script src="script.js"></script>
 </body>
 </html>
