@@ -1,4 +1,32 @@
 document.addEventListener("DOMContentLoaded", () => {
+  const heroPhoto = document.getElementById("hero-photo");
+  const photoSwitch = document.querySelector(".photo-switch");
+
+  if (heroPhoto && photoSwitch) {
+    const photoOptions = photoSwitch.querySelectorAll(".photo-option");
+    photoOptions.forEach((option) => {
+      option.addEventListener("click", () => {
+        const selected = option.dataset.photo;
+        if (heroPhoto.dataset.current === selected) return;
+
+        heroPhoto.classList.add("switching");
+        setTimeout(() => {
+          const isPhoto = selected === "photo";
+          heroPhoto.src = isPhoto ? "avi.jpg?v=original" : "avi-avatar.png?v=avatar";
+          heroPhoto.alt = isPhoto ? "Avinash Dale" : "Avinash Dale avatar";
+          heroPhoto.dataset.current = selected;
+          photoSwitch.classList.toggle("photo-mode", isPhoto);
+          photoOptions.forEach((item) => {
+            const active = item.dataset.photo === selected;
+            item.classList.toggle("active", active);
+            item.setAttribute("aria-pressed", String(active));
+          });
+          heroPhoto.classList.remove("switching");
+        }, 220);
+      });
+    });
+  }
+
   // 1. Scroll Progress, Active Nav Highlighting & Back-to-Top Visibility
   const sections = document.querySelectorAll("section[id]");
   const navLinks = document.querySelectorAll(".nav-link");

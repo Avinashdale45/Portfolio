@@ -324,6 +324,69 @@ section {
   box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.14);
 }
 
+.photo-switch {
+  position: absolute;
+  left: 50%;
+  bottom: -68px;
+  z-index: 4;
+  width: 178px;
+  height: 38px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 3px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 999px;
+  background: var(--bg-card);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
+  transform: translateX(-50%);
+}
+
+.photo-switch-slider {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: calc(50% - 3px);
+  height: 30px;
+  border-radius: 999px;
+  background: var(--accent-teal);
+  transition: transform 0.28s ease;
+}
+
+.photo-switch.photo-mode .photo-switch-slider {
+  transform: translateX(86px);
+}
+
+.photo-option {
+  position: relative;
+  z-index: 2;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 0.72rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.photo-option.active {
+  color: #0b1324;
+}
+
+#hero-photo.switching {
+  opacity: 0;
+  transform: scale(0.96);
+}
+
+#hero-photo {
+  transition: opacity 0.22s ease, transform 0.22s ease;
+}
+
+@media (max-width: 768px) {
+  .photo-switch {
+    bottom: -64px;
+  }
+}
+
 .hero-badge {
   background: rgba(56, 189, 248, 0.12);
   color: var(--accent-teal);

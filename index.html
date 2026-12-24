@@ -58,8 +58,13 @@
     <div class="hero-portrait" aria-label="Portrait of Avinash Dale">
       <div class="portrait-accent portrait-accent-one"></div>
       <div class="portrait-accent portrait-accent-two"></div>
-      <img src="avi-avatar.png?v=avatar" alt="Avinash Dale avatar" />
+      <img id="hero-photo" src="avi-avatar.png?v=avatar" alt="Avinash Dale avatar" data-current="avatar" />
       <div class="portrait-status"><span></span> Available for opportunities</div>
+      <div class="photo-switch" role="group" aria-label="Choose profile photo">
+        <button type="button" class="photo-option active" data-photo="avatar" aria-pressed="true">Avatar</button>
+        <button type="button" class="photo-option" data-photo="photo" aria-pressed="false">Photo</button>
+        <span class="photo-switch-slider" aria-hidden="true"></span>
+      </div>
     </div>
   </section>
 
