@@ -227,10 +227,96 @@ section {
 .hero {
   padding-top: 5rem;
   padding-bottom: 3rem;
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
   align-items: center;
-  text-align: center;
+  gap: 4rem;
+  text-align: left;
+}
+
+.hero-copy {
+  min-width: 0;
+}
+
+.hero-portrait {
+  position: relative;
+  width: min(100%, 380px);
+  justify-self: center;
+  padding: 0.7rem;
+  border: 1px solid rgba(56, 189, 248, 0.32);
+  border-radius: 34% 34% 18px 18px;
+  background: linear-gradient(145deg, rgba(56, 189, 248, 0.16), rgba(245, 185, 66, 0.08));
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.34);
+}
+
+.hero-portrait::before {
+  content: "";
+  position: absolute;
+  inset: -14px;
+  border: 1px solid rgba(245, 185, 66, 0.22);
+  border-radius: 36% 36% 26px 26px;
+  transform: rotate(3deg);
+  pointer-events: none;
+}
+
+.hero-portrait img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: 50% 18%;
+  border-radius: 32% 32% 12px 12px;
+  filter: saturate(0.92) contrast(1.04);
+}
+
+.portrait-accent {
+  position: absolute;
+  z-index: 2;
+  border-radius: 999px;
+  pointer-events: none;
+}
+
+.portrait-accent-one {
+  width: 14px;
+  height: 14px;
+  background: var(--accent-teal);
+  right: -16px;
+  top: 22%;
+  box-shadow: 0 0 24px rgba(56, 189, 248, 0.8);
+}
+
+.portrait-accent-two {
+  width: 9px;
+  height: 9px;
+  background: var(--accent-gold);
+  left: -12px;
+  bottom: 24%;
+  box-shadow: 0 0 18px rgba(245, 185, 66, 0.7);
+}
+
+.portrait-status {
+  position: absolute;
+  left: -22px;
+  bottom: 22px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: 999px;
+  background: var(--bg-card);
+  color: var(--text-primary);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
+  font-size: 0.78rem;
+  white-space: nowrap;
+}
+
+.portrait-status span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #22c55e;
+  box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.14);
 }
 
 .hero-badge {
@@ -272,7 +358,6 @@ section {
   display: flex;
   gap: 1rem;
   flex-wrap: wrap;
-  justify-content: center;
 }
 
 .btn-primary {
@@ -811,6 +896,20 @@ textarea:focus {
 
 /* Responsive Breakpoints */
 @media (max-width: 768px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+    text-align: center;
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+
+  .hero-portrait {
+    width: min(82vw, 350px);
+  }
+
   .contact-grid {
     grid-template-columns: 1fr;
   }
