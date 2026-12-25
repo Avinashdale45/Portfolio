@@ -55,10 +55,23 @@
         <a href="#contact" class="btn-outline">Get In Touch</a>
       </div>
     </div>
-    <div class="hero-portrait" aria-label="Portrait of Avinash Dale">
+    <div class="hero-portrait" aria-roledescription="carousel" aria-label="Avinash Dale portrait slider">
       <div class="portrait-accent portrait-accent-one"></div>
       <div class="portrait-accent portrait-accent-two"></div>
-      <img src="avi.jpg?v=front-page" alt="Avinash Dale" />
+      <div class="portrait-slider">
+        <div class="portrait-slider-track">
+          <div class="portrait-slide" aria-hidden="false">
+            <img src="avi.jpg?v=front-page" alt="Avinash Dale, professional profile" width="685" height="913" />
+          </div>
+          <div class="portrait-slide" aria-hidden="true">
+            <img src="assets/images/avi-avatar.png" alt="3D cartoon developer avatar working on a laptop" width="679" height="452" />
+          </div>
+        </div>
+      </div>
+      <div class="portrait-slider-dots" role="group" aria-label="Choose portrait">
+        <button class="portrait-dot active" type="button" aria-label="Show professional profile" aria-current="true" data-slide="0"></button>
+        <button class="portrait-dot" type="button" aria-label="Show 3D developer avatar" aria-current="false" data-slide="1"></button>
+      </div>
       <div class="portrait-status"><span></span> Available for opportunities</div>
     </div>
   </section>

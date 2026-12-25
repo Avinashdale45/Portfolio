@@ -239,4 +239,70 @@ document.addEventListener("DOMContentLoaded", () => {
   if (yearEl) {
     yearEl.textContent = new Date().getFullYear();
   }
+
+  // 11. Hero Portrait Slider
+  const portrait = document.querySelector(".hero-portrait");
+  const portraitTrack = document.querySelector(".portrait-slider-track");
+  const portraitSlides = Array.from(document.querySelectorAll(".portrait-slide"));
+  const portraitDots = Array.from(document.querySelectorAll(".portrait-dot"));
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+  if (portrait && portraitTrack && portraitSlides.length === portraitDots.length) {
+    let portraitIndex = 0;
+    let portraitTimer = null;
+
+    const showPortrait = (index) => {
+      portraitIndex = (index + portraitSlides.length) % portraitSlides.length;
+      portraitTrack.style.transform = `translateX(-${portraitIndex * 50}%)`;
+
+      portraitSlides.forEach((slide, slideIndex) => {
+        slide.setAttribute("aria-hidden", String(slideIndex !== portraitIndex));
+      });
+
+      portraitDots.forEach((dot, dotIndex) => {
+        const active = dotIndex === portraitIndex;
+        dot.classList.toggle("active", active);
+        dot.setAttribute("aria-current", String(active));
+      });
+    };
+
+    const stopPortraitTimer = () => {
+      if (portraitTimer !== null) {
+        window.clearInterval(portraitTimer);
+        portraitTimer = null;
+      }
+    };
+
+    const startPortraitTimer = () => {
+      stopPortraitTimer();
+      if (!reduceMotion.matches) {
+        portraitTimer = window.setInterval(() => {
+          showPortrait(portraitIndex + 1);
+        }, 4000);
+      }
+    };
+
+    portraitDots.forEach((dot) => {
+      dot.addEventListener("click", () => {
+        showPortrait(Number(dot.dataset.slide));
+        startPortraitTimer();
+      });
+    });
+
+    portrait.addEventListener("mouseenter", stopPortraitTimer);
+    portrait.addEventListener("mouseleave", startPortraitTimer);
+    portrait.addEventListener("focusin", stopPortraitTimer);
+    portrait.addEventListener("focusout", (event) => {
+      if (!portrait.contains(event.relatedTarget)) startPortraitTimer();
+    });
+
+    reduceMotion.addEventListener("change", startPortraitTimer);
+    document.addEventListener("visibilitychange", () => {
+      if (document.hidden) stopPortraitTimer();
+      else startPortraitTimer();
+    });
+
+    showPortrait(0);
+    startPortraitTimer();
+  }
 });
