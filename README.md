@@ -1,4 +1,4 @@
-# Avinash Dale | Data Analyst & Data Scientist Portfolio
+# Data Analyst & Data Scientist Portfolio
 
 A responsive personal portfolio website showcasing my data analytics and machine learning projects, skills, experience, certifications and education. Built with plain HTML, CSS and JavaScript, with no frameworks or build step.
 
