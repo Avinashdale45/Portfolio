@@ -242,7 +242,9 @@ section {
   position: relative;
   width: min(100%, 390px);
   aspect-ratio: 1;
+  align-self: center;
   justify-self: center;
+  margin-inline: auto;
   padding: 0.55rem;
   border: 1px solid rgba(56, 189, 248, 0.38);
   border-radius: 50%;
